@@ -1,0 +1,17 @@
+{
+  "name": "picture-book-kit",
+  "description": "Write a children's picture book spread by spread and build it as a fixed-layout EPUB 3 from one image per page. Two skills: a manuscript writer with craft lessons, and an EPUB builder with a check of the result and a KDP reference in which every statement names the help page it was read on.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Deniz Arsan"
+  },
+  "repository": "https://github.com/denizpan/picture-book-kit",
+  "license": "MIT",
+  "keywords": [
+    "picture-book",
+    "epub",
+    "kdp",
+    "childrens-books",
+    "claude-code"
+  ]
+}

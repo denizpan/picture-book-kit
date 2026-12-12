@@ -1,0 +1,19 @@
+{
+  "title": "The Shrew and the Thimble",
+  "author": "Your Name",
+  "language": "en",
+  "identifier": "auto",
+  "publisher": "",
+  "description": "One day a small shrew finds a thimble in a boatyard and asks whose it is.",
+  "date": "2026-03-15",
+  "cover": "pages/cover.jpg",
+  "orientation": "auto",
+  "pages": [
+    { "image": "pages/01-title.jpg", "label": "Title page", "text": "The Shrew and the Thimble" },
+    { "image": "pages/02-copyright.jpg", "label": "Copyright", "text": "Text and pictures copyright 2026 Your Name." },
+    { "image": "pages/03.jpg", "label": "The story begins", "text": "One day a small shrew found a thimble under an upturned boat." },
+    { "image": "pages/04.jpg", "text": "It was cold and smooth, and it rang when she tapped it. \"Whose are you?\" asked the shrew." },
+    { "image": "pages/05.jpg", "text": "Nobody answered. So the shrew rolled it across the yard and went to find out." },
+    { "image": "pages/06-back.jpg", "label": "Back cover", "text": "A story about a shrew, a thimble and whose it was." }
+  ]
+}
