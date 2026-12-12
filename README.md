@@ -129,6 +129,10 @@ Tested in December 2026 on Windows 10 with Python 3.14:
   The writer skill read the characters and the shape of the book from the `CLAUDE.md` of a
   small test project, showed its plan before a four-spread manuscript in the documented format,
   counted the words and said what it could not check.
+- After publishing, the plugin was installed from GitHub into an empty Claude Code configuration
+  folder. The installed files were the audited ones, and the installed builder script built and
+  verified a small book from generated page images. The skills were not run through Claude Code
+  from that installed copy.
 
 Not tested:
 
@@ -161,6 +165,9 @@ This is an independent project. It is not affiliated with or endorsed by Amazon.
 - [translation-bible](https://github.com/denizpan/translation-bible): professional translation and natural writing standards
 - [turkce-dil-uzmanlari](https://github.com/denizpan/turkce-dil-uzmanlari): Turkish and English language experts with a live Turkish dictionary checker
 - [chatgpt-claude-bridge](https://github.com/denizpan/chatgpt-claude-bridge): a local mailbox that lets Claude Code and Codex leave each other messages
+- [voiceover-quality-gate](https://github.com/denizpan/voiceover-quality-gate): checks generated narration before it is published
+- [public-release-audit](https://github.com/denizpan/public-release-audit): audits a private skill, plugin or repository before it is published
+- [kids-content-review-board](https://github.com/denizpan/kids-content-review-board): AI readers for children's stories and texts, and a safety and privacy check for the pages and apps that carry them
 
 ## Licence
 
